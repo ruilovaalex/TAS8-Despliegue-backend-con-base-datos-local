@@ -32,10 +32,9 @@ package.json
 src
 tsconfig.json
 82
-31.2M	/app
-du: C:/Program Files/Git/app: No such file or directory
+31.2M	/app  (imagen de una etapa)
 v22.23.5
 psql (PostgreSQL) 17.12
 [tas8-backend:simple] 296122970
 [tas8-backend:multistage] 245369460
-5.2M	/app
+5.2M	/app  (imagen multi-etapa)
