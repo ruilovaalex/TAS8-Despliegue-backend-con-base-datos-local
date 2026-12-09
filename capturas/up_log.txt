@@ -1,0 +1,628 @@
+ Image dpage/pgadmin4:latest Pulling 
+ Image postgres:17-alpine Pulling 
+ 7b229517ed22 Pulling fs layer 0B
+ 0a6449e9caa9 Pulling fs layer 0B
+ 7a707c69dee1 Pulling fs layer 0B
+ 9e0270056964 Pulling fs layer 0B
+ da5e39b7e9d8 Pulling fs layer 0B
+ 86c0f5157535 Pulling fs layer 0B
+ eeb47ffdf62f Pulling fs layer 0B
+ 9b83ea704a1b Pulling fs layer 0B
+ 670e4cbd325a Pulling fs layer 0B
+ b277aed9d48d Pulling fs layer 0B
+ 1c9cc35ec380 Pulling fs layer 0B
+ a30f13ed6871 Pulling fs layer 0B
+ c50256bf4a3f Pulling fs layer 0B
+ f37896345386 Pulling fs layer 0B
+ 574fa68bb4e8 Pulling fs layer 0B
+ b012a19d1d67 Pulling fs layer 0B
+ 916b0eb93fde Pulling fs layer 0B
+ 9e1bad0720cc Pulling fs layer 0B
+ fe535386b763 Pulling fs layer 0B
+ 171522d3f39a Pulling fs layer 0B
+ f2de117a268f Pulling fs layer 0B
+ 3df561f1dda2 Pulling fs layer 0B
+ 91a38d14e48c Pulling fs layer 0B
+ 24ffd0f373df Pulling fs layer 0B
+ 6ebf3eb55fed Pulling fs layer 0B
+ eeb47ffdf62f Downloading 308.9kB
+ 9b83ea704a1b Downloading 780B
+ eeb47ffdf62f Download complete 0B
+ 9b83ea704a1b Downloading 780B
+ b277aed9d48d Downloading 191B
+ b012a19d1d67 Downloading 1.049MB
+ 9b83ea704a1b Download complete 0B
+ b277aed9d48d Download complete 0B
+ b012a19d1d67 Downloading 2.839MB
+ b012a19d1d67 Downloading 3.146MB
+ b012a19d1d67 Downloading 4.194MB
+ b012a19d1d67 Downloading 6.291MB
+ 1c9cc35ec380 Downloading 1.049MB
+ 670e4cbd325a Downloading 1.049MB
+ 1c9cc35ec380 Downloading 3.146MB
+ 670e4cbd325a Downloading 1.049MB
+ b012a19d1d67 Downloading 8.389MB
+ 1c9cc35ec380 Downloading 4.194MB
+ 670e4cbd325a Downloading 1.049MB
+ b012a19d1d67 Downloading 9.437MB
+ 670e4cbd325a Downloading 1.049MB
+ b012a19d1d67 Downloading 11.53MB
+ 1c9cc35ec380 Downloading 5.243MB
+ 1c9cc35ec380 Downloading 5.243MB
+ 670e4cbd325a Downloading 1.049MB
+ b012a19d1d67 Downloading 14.68MB
+ 1c9cc35ec380 Downloading 6.291MB
+ 670e4cbd325a Downloading 2.097MB
+ b012a19d1d67 Downloading 15.73MB
+ 1c9cc35ec380 Downloading 7.34MB
+ 670e4cbd325a Downloading 2.097MB
+ b012a19d1d67 Downloading 17.83MB
+ 1c9cc35ec380 Downloading 8.389MB
+ 670e4cbd325a Downloading 2.097MB
+ b012a19d1d67 Downloading 19.92MB
+ 1c9cc35ec380 Downloading 9.437MB
+ 670e4cbd325a Downloading 2.097MB
+ b012a19d1d67 Downloading 20.97MB
+ 1c9cc35ec380 Downloading 10.49MB
+ 670e4cbd325a Downloading 2.097MB
+ b012a19d1d67 Downloading 23.07MB
+ 1c9cc35ec380 Downloading 11.53MB
+ 670e4cbd325a Downloading 3.146MB
+ b012a19d1d67 Downloading 25.17MB
+ 670e4cbd325a Downloading 3.146MB
+ b012a19d1d67 Downloading 26.21MB
+ 1c9cc35ec380 Downloading 13.63MB
+ 670e4cbd325a Downloading 3.146MB
+ b012a19d1d67 Downloading 28.31MB
+ 1c9cc35ec380 Downloading 14.68MB
+ 1c9cc35ec380 Download complete 0B
+ 670e4cbd325a Downloading 4.194MB
+ b012a19d1d67 Downloading 30.41MB
+ b012a19d1d67 Downloading 32.51MB
+ a30f13ed6871 Download complete 0B
+ 670e4cbd325a Downloading 4.194MB
+ b012a19d1d67 Downloading 34.6MB
+ 670e4cbd325a Downloading 4.194MB
+ 670e4cbd325a Downloading 5.243MB
+ b012a19d1d67 Downloading 36.7MB
+ 670e4cbd325a Downloading 5.243MB
+ b012a19d1d67 Downloading 37.75MB
+ c50256bf4a3f Downloading 1.049MB
+ 670e4cbd325a Downloading 5.546MB
+ b012a19d1d67 Downloading 39.85MB
+ c50256bf4a3f Downloading 3.011MB
+ 670e4cbd325a Downloading 6.291MB
+ b012a19d1d67 Downloading 40.89MB
+ c50256bf4a3f Downloading 4.194MB
+ 670e4cbd325a Downloading 6.291MB
+ b012a19d1d67 Downloading 42.99MB
+ c50256bf4a3f Downloading 5.243MB
+ 670e4cbd325a Downloading 7.34MB
+ b012a19d1d67 Downloading 44.04MB
+ c50256bf4a3f Downloading 7.34MB
+ 670e4cbd325a Downloading 7.34MB
+ b012a19d1d67 Downloading 46.14MB
+ c50256bf4a3f Downloading 8.389MB
+ 670e4cbd325a Downloading 8.389MB
+ b012a19d1d67 Downloading 47.19MB
+ c50256bf4a3f Download complete 0B
+ 670e4cbd325a Downloading 8.389MB
+ b012a19d1d67 Downloading 49.28MB
+ 670e4cbd325a Downloading 9.437MB
+ b012a19d1d67 Downloading 50.33MB
+ 670e4cbd325a Downloading 10.49MB
+ b012a19d1d67 Downloading 51.38MB
+ f37896345386 Downloading 1.049MB
+ f37896345386 Downloading 2.097MB
+ 670e4cbd325a Downloading 10.49MB
+ b012a19d1d67 Downloading 52.43MB
+ f37896345386 Downloading 3.146MB
+ 670e4cbd325a Downloading 11.53MB
+ b012a19d1d67 Downloading 53.48MB
+ f37896345386 Download complete 0B
+ 670e4cbd325a Downloading 12.58MB
+ b012a19d1d67 Downloading 54.53MB
+ 574fa68bb4e8 Downloading 821B
+ 670e4cbd325a Downloading 13.63MB
+ b012a19d1d67 Downloading 55.57MB
+ 574fa68bb4e8 Download complete 0B
+ 670e4cbd325a Downloading 14.68MB
+ b012a19d1d67 Downloading 56.62MB
+ 670e4cbd325a Downloading 14.68MB
+ b012a19d1d67 Downloading 58.72MB
+ 670e4cbd325a Downloading 15.73MB
+ b012a19d1d67 Downloading 59.77MB
+ 670e4cbd325a Downloading 15.77MB
+ b012a19d1d67 Downloading 60.82MB
+ 670e4cbd325a Downloading 16.78MB
+ b012a19d1d67 Downloading 61.87MB
+ 7b229517ed22 Downloading 1.049MB
+ b012a19d1d67 Downloading 62.91MB
+ 7b229517ed22 Downloading 2.097MB
+ 670e4cbd325a Downloading 17.83MB
+ 7b229517ed22 Downloading 3.146MB
+ 670e4cbd325a Downloading 18.87MB
+ b012a19d1d67 Downloading 63.96MB
+ 670e4cbd325a Downloading 19.92MB
+ b012a19d1d67 Downloading 65.01MB
+ 7b229517ed22 Download complete 0B
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 22.02MB
+ b012a19d1d67 Downloading 66.06MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 23.07MB
+ b012a19d1d67 Downloading 67.11MB
+ 9e0270056964 Download complete 0B
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 24.12MB
+ b012a19d1d67 Downloading 68.16MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 25.17MB
+ b012a19d1d67 Downloading 70.25MB
+ da5e39b7e9d8 Download complete 0B
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 26.21MB
+ b012a19d1d67 Downloading 71.3MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 27.26MB
+ b012a19d1d67 Downloading 72.18MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 28.31MB
+ b012a19d1d67 Downloading 72.35MB
+ 86c0f5157535 Downloading 1.049MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 29.36MB
+ b012a19d1d67 Downloading 73.4MB
+ 86c0f5157535 Downloading 2.097MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 30.41MB
+ b012a19d1d67 Downloading 74.45MB
+ 86c0f5157535 Downloading 3.146MB
+ 7b229517ed22 Extracting 1B
+ 670e4cbd325a Downloading 31.46MB
+ b012a19d1d67 Downloading 75.5MB
+ 86c0f5157535 Downloading 4.194MB
+ 7b229517ed22 Extracting 2B
+ 86c0f5157535 Downloading 5.243MB
+ 670e4cbd325a Downloading 32.51MB
+ b012a19d1d67 Downloading 76.07MB
+ 7b229517ed22 Extracting 2B
+ 670e4cbd325a Downloading 33.55MB
+ b012a19d1d67 Downloading 76.07MB
+ 86c0f5157535 Downloading 6.291MB
+ 7b229517ed22 Extracting 2B
+ 670e4cbd325a Downloading 34.6MB
+ b012a19d1d67 Download complete 0B
+ 86c0f5157535 Downloading 7.34MB
+ 0a6449e9caa9 Downloading 210.9kB
+ 7b229517ed22 Extracting 2B
+ 670e4cbd325a Downloading 35.65MB
+ 86c0f5157535 Downloading 9.437MB
+ 0a6449e9caa9 Download complete 0B
+ 7b229517ed22 Extracting 2B
+ 670e4cbd325a Downloading 36.47MB
+ 86c0f5157535 Downloading 10.49MB
+ 7a707c69dee1 Downloading 98B
+ 7b229517ed22 Extracting 2B
+ 86c0f5157535 Downloading 11.53MB
+ 6ebf3eb55fed Download complete 0B
+ 7a707c69dee1 Download complete 0B
+ 670e4cbd325a Download complete 0B
+ 7b229517ed22 Extracting 2B
+ 86c0f5157535 Download complete 0B
+ 9e1bad0720cc Download complete 0B
+ 7b229517ed22 Extracting 2B
+ 7b229517ed22 Extracting 2B
+ 7b229517ed22 Extracting 2B
+ 916b0eb93fde Downloading 1.049MB
+ 171522d3f39a Download complete 0B
+ fe535386b763 Downloading 1.049MB
+ 7b229517ed22 Extracting 3B
+ fe535386b763 Downloading 3.146MB
+ 916b0eb93fde Downloading 2.097MB
+ 7b229517ed22 Extracting 3B
+ fe535386b763 Downloading 4.194MB
+ f2de117a268f Download complete 0B
+ 7b229517ed22 Extracting 3B
+ 916b0eb93fde Download complete 0B
+ fe535386b763 Downloading 6.291MB
+ 916b0eb93fde Extracting 1B
+ 7b229517ed22 Extracting 3B
+ 3df561f1dda2 Download complete 0B
+ fe535386b763 Downloading 7.34MB
+ 916b0eb93fde Extracting 1B
+ 7b229517ed22 Extracting 3B
+ 24ffd0f373df Download complete 0B
+ fe535386b763 Downloading 8.389MB
+ 916b0eb93fde Extracting 1B
+ 7b229517ed22 Extracting 3B
+ 91a38d14e48c Downloading 901.1kB
+ fe535386b763 Downloading 8.389MB
+ 916b0eb93fde Pull complete 0B
+ 7b229517ed22 Extracting 3B
+ 44136fa355b3 Already exists 0B
+ fe535386b763 Downloading 10.49MB
+ 91a38d14e48c Download complete 0B
+ f2de117a268f Pull complete 0B
+ 91a38d14e48c Extracting 1B
+ 7b229517ed22 Extracting 3B
+ 85e7aefb2297 Download complete 0B
+ fe535386b763 Downloading 11.53MB
+ 24ffd0f373df Pull complete 0B
+ 91a38d14e48c Pull complete 0B
+ 7b229517ed22 Extracting 3B
+ fe535386b763 Downloading 12.58MB
+ 7b229517ed22 Extracting 3B
+ 6d5588fa1dab Download complete 0B
+ 51d2abc4df16 Download complete 0B
+ fe535386b763 Downloading 14.41MB
+ 7b229517ed22 Pull complete 0B
+ 9e0270056964 Extracting 1B
+ fe535386b763 Downloading 15.73MB
+ 9e0270056964 Extracting 1B
+ fe535386b763 Downloading 17.83MB
+ 9e0270056964 Extracting 1B
+ fe535386b763 Downloading 18.87MB
+ 9e0270056964 Extracting 1B
+ fe535386b763 Downloading 20.97MB
+ 9e0270056964 Pull complete 0B
+ fe535386b763 Downloading 22.15MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 24.12MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 25.17MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 26.21MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 27.26MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 29.36MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 30.41MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 32.51MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 34.6MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 35.65MB
+ 1c9cc35ec380 Extracting 1B
+ fe535386b763 Downloading 37.75MB
+ 1c9cc35ec380 Extracting 2B
+ fe535386b763 Downloading 38.8MB
+ 1c9cc35ec380 Extracting 2B
+ fe535386b763 Downloading 39.85MB
+ 1c9cc35ec380 Extracting 2B
+ fe535386b763 Downloading 42.99MB
+ 1c9cc35ec380 Pull complete 0B
+ a30f13ed6871 Pull complete 0B
+ c50256bf4a3f Extracting 1B
+ fe535386b763 Downloading 44.04MB
+ c50256bf4a3f Extracting 1B
+ fe535386b763 Downloading 46.14MB
+ c50256bf4a3f Extracting 1B
+ fe535386b763 Downloading 48.23MB
+ c50256bf4a3f Extracting 1B
+ fe535386b763 Downloading 49.95MB
+ c50256bf4a3f Pull complete 0B
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 51.38MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 53.48MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 54.53MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 56.62MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 58.72MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 59.77MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 61.87MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 63.96MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 65.01MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 67.11MB
+ b012a19d1d67 Extracting 1B
+ fe535386b763 Downloading 69.21MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 70.25MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 72.35MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 74.45MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 77.59MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 78.64MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 80.74MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 82.84MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 84.93MB
+ b012a19d1d67 Extracting 2B
+ fe535386b763 Downloading 85.98MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 88.08MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 90.18MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 92.27MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 94.37MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 96.47MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 98.57MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 99.61MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 101.7MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 102.8MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 104.9MB
+ b012a19d1d67 Extracting 3B
+ fe535386b763 Downloading 107MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 108MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 110.1MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 112MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 113.2MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 115.3MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 115.3MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Downloading 115.3MB
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Download complete 0B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 4B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 1B
+ b012a19d1d67 Extracting 5B
+ b012a19d1d67 Extracting 5B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 2B
+ fe535386b763 Extracting 2B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 6B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 7B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 7B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 7B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 7B
+ fe535386b763 Extracting 3B
+ b012a19d1d67 Extracting 7B
+ b012a19d1d67 Pull complete 0B
+ fe535386b763 Extracting 3B
+ fe535386b763 Extracting 3B
+ f37896345386 Extracting 1B
+ f37896345386 Pull complete 0B
+ fe535386b763 Extracting 3B
+ eeb47ffdf62f Pull complete 0B
+ b277aed9d48d Pull complete 0B
+ fe535386b763 Extracting 3B
+ 7a707c69dee1 Pull complete 0B
+ fe535386b763 Extracting 4B
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 1B
+ fe535386b763 Extracting 4B
+ 86c0f5157535 Extracting 1B
+ fe535386b763 Extracting 4B
+ fe535386b763 Extracting 4B
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 1B
+ fe535386b763 Extracting 4B
+ 86c0f5157535 Extracting 1B
+ fe535386b763 Extracting 4B
+ 6ebf3eb55fed Pull complete 0B
+ 3df561f1dda2 Pull complete 0B
+ 86c0f5157535 Extracting 1B
+ fe535386b763 Pull complete 0B
+ 9e1bad0720cc Pull complete 0B
+ 171522d3f39a Pull complete 0B
+ Image postgres:17-alpine Pulled 
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 1B
+ 86c0f5157535 Extracting 2B
+ 86c0f5157535 Extracting 2B
+ 86c0f5157535 Extracting 2B
+ 86c0f5157535 Extracting 2B
+ 86c0f5157535 Extracting 2B
+ 86c0f5157535 Extracting 2B
+ 670e4cbd325a Extracting 1B
+ 86c0f5157535 Pull complete 0B
+ 670e4cbd325a Extracting 1B
+ 670e4cbd325a Extracting 1B
+ 670e4cbd325a Extracting 1B
+ 670e4cbd325a Extracting 1B
+ 574fa68bb4e8 Pull complete 0B
+ da5e39b7e9d8 Pull complete 0B
+ 670e4cbd325a Pull complete 0B
+ 9b83ea704a1b Pull complete 0B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Extracting 1B
+ 0a6449e9caa9 Pull complete 0B
+ Image dpage/pgadmin4:latest Pulled 
+ Image tas8-backend:multistage Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 602B 0.1s done
+#1 DONE 0.1s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 765B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/node:22-alpine
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 88B 0.0s done
+#4 DONE 0.0s
+
+#5 [build 1/7] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+#5 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a 0.0s done
+#5 DONE 0.0s
+
+#6 [build 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [internal] load build context
+#7 transferring context: 44.98kB 0.0s done
+#7 DONE 0.1s
+
+#8 [build 3/7] COPY package*.json ./
+#8 DONE 0.7s
+
+#9 [build 4/7] RUN npm ci
+#9 3.918 
+#9 3.918 added 92 packages, and audited 93 packages in 3s
+#9 3.918 
+#9 3.918 31 packages are looking for funding
+#9 3.918   run `npm fund` for details
+#9 3.919 
+#9 3.919 found 0 vulnerabilities
+#9 3.921 npm notice
+#9 3.921 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#9 3.921 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#9 3.921 npm notice To update run: npm install -g npm@12.2.3
+#9 3.921 npm notice
+#9 ...
+
+#10 [deps 4/4] RUN npm ci --omit=dev && npm cache clean --force
+#10 3.386 
+#10 3.386 added 79 packages, and audited 80 packages in 3s
+#10 3.386 
+#10 3.386 31 packages are looking for funding
+#10 3.386   run `npm fund` for details
+#10 3.386 
+#10 3.386 found 0 vulnerabilities
+#10 3.387 npm notice
+#10 3.387 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#10 3.387 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 3.387 npm notice To update run: npm install -g npm@12.2.3
+#10 3.387 npm notice
+#10 3.669 npm warn using --force Recommended protections disabled.
+#10 DONE 4.3s
+
+#9 [build 4/7] RUN npm ci
+#9 DONE 4.3s
+
+#11 [build 5/7] COPY tsconfig.json ./
+#11 DONE 0.1s
+
+#12 [final 3/5] COPY --from=deps /app/node_modules ./node_modules
+#12 ...
+
+#13 [build 6/7] COPY src ./src
+#13 DONE 0.1s
+
+#12 [final 3/5] COPY --from=deps /app/node_modules ./node_modules
+#12 DONE 0.3s
+
+#14 [build 7/7] RUN npm run build
+#14 0.549 
+#14 0.549 > tas8-backend-docker@1.0.0 build
+#14 0.549 > tsc
+#14 0.549 
+#14 DONE 2.8s
+
+#15 [final 4/5] COPY --from=build /app/dist ./dist
+#15 DONE 0.1s
+
+#16 [final 5/5] COPY package.json ./
+#16 DONE 0.1s
+
+#17 exporting to image
+#17 exporting layers
+#17 exporting layers 0.4s done
+#17 exporting manifest sha256:1ae8b7c70e7b752a63ab94db350e59a0cc7bf257ac1a639a34691228a4f31eca 0.0s done
+#17 exporting config sha256:c84276601d5a990e35c1f0759207d43433947b7c946431e8a1cbafb18e7910a8 0.0s done
+#17 exporting attestation manifest sha256:4fbd09c88c52bb4843e7044b09c2e4c6743d63b7d0d370dc637289a05cd20298 0.0s done
+#17 exporting manifest list sha256:bf4a3deb33c842171af2d0335a3f0b85eb66d256674aaade86c0dbecea45234c 0.0s done
+#17 naming to docker.io/library/tas8-backend:multistage
+#17 naming to docker.io/library/tas8-backend:multistage done
+#17 unpacking to docker.io/library/tas8-backend:multistage
+#17 unpacking to docker.io/library/tas8-backend:multistage 0.4s done
+#17 DONE 0.9s
+
+#18 resolving provenance for metadata file
+#18 DONE 0.0s
+ Image tas8-backend:multistage Built 
+ Network tas8_tas8-net Creating 
+ Volume tas8_pgadmin-data Creating 
+ Volume tas8_pgdata Creating 
+ Volume tas8_pgadmin-data Creating 
+ Volume tas8_pgdata Creating 
+ Network tas8_tas8-net Creating 
+ Volume tas8_pgadmin-data Created 
+ Volume tas8_pgdata Created 
+ Volume tas8_pgdata Created 
+ Volume tas8_pgadmin-data Created 
+ Network tas8_tas8-net Created 
+ Network tas8_tas8-net Created 
+ Container tas8-postgres Creating 
+ Container tas8-postgres Created 
+ Container tas8-pgadmin Creating 
+ Container tas8-backend Creating 
+ Container tas8-backend Created 
+ Container tas8-pgadmin Created 
+ Container tas8-postgres Starting 
+ Container tas8-postgres Started 
+ Container tas8-postgres Waiting 
+ Container tas8-postgres Waiting 
+ Container tas8-postgres Healthy 
+ Container tas8-pgadmin Starting 
+ Container tas8-postgres Healthy 
+ Container tas8-backend Starting 
+ Container tas8-pgadmin Started 
+ Container tas8-backend Started 

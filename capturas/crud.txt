@@ -1,0 +1,18 @@
+$ GET /health 
+{"estado":"ok","baseDeDatos":"conectada"}  [HTTP 200]
+$ GET /productos 
+[{"id":1,"nombre":"Teclado mecánico","precio":"45.50","stock":12,"creado_en":"2026-12-09T02:35:39.556Z"},{"id":2,"nombre":"Mouse inalámbrico","precio":"18.99","stock":30,"creado_en":"2026-12-09T02:35:39.556Z"}]  [HTTP 200]
+$ POST /productos {"nombre":"Monitor 24 pulgadas","precio":129.9,"stock":5}
+{"id":3,"nombre":"Monitor 24 pulgadas","precio":"129.90","stock":5,"creado_en":"2026-12-09T02:36:00.028Z"}  [HTTP 201]
+$ GET /productos/3 
+{"id":3,"nombre":"Monitor 24 pulgadas","precio":"129.90","stock":5,"creado_en":"2026-12-09T02:36:00.028Z"}  [HTTP 200]
+$ PUT /productos/3 {"nombre":"Monitor 24 pulgadas","precio":119.9,"stock":4}
+{"id":3,"nombre":"Monitor 24 pulgadas","precio":"119.90","stock":4,"creado_en":"2026-12-09T02:36:00.028Z"}  [HTTP 200]
+$ DELETE /productos/2 
+  [HTTP 204]
+$ GET /productos/2 
+{"error":"Producto no encontrado"}  [HTTP 404]
+$ POST /productos {"nombre":"","precio":-1}
+{"error":"Se requiere nombre (texto), precio (>= 0) y stock (entero >= 0)"}  [HTTP 400]
+$ GET /productos 
+[{"id":1,"nombre":"Teclado mecánico","precio":"45.50","stock":12,"creado_en":"2026-12-09T02:35:39.556Z"},{"id":3,"nombre":"Monitor 24 pulgadas","precio":"119.90","stock":4,"creado_en":"2026-12-09T02:36:00.028Z"}]  [HTTP 200]

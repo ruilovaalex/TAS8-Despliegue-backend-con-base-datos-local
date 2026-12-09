@@ -1,0 +1,41 @@
+NAME            IMAGE                     COMMAND                  SERVICE    CREATED         STATUS                           PORTS
+tas8-backend    tas8-backend:multistage   "docker-entrypoint.s…"   backend    8 seconds ago   Up 1 second (health: starting)   127.0.0.1:3000->3000/tcp
+tas8-pgadmin    dpage/pgadmin4:latest     "/entrypoint.sh"         pgadmin    8 seconds ago   Up 1 second                      127.0.0.1:5050->80/tcp
+tas8-postgres   postgres:17-alpine        "docker-entrypoint.s…"   postgres   8 seconds ago   Up 7 seconds (healthy)           127.0.0.1:5433->5432/tcp
+
+DRIVER    VOLUME NAME
+local     tas8_pgadmin-data
+local     tas8_pgdata
+
+NETWORK ID     NAME            DRIVER    SCOPE
+6bb7833b7d22   tas8_tas8-net   bridge    local
+
+tas8-postgres 172.19.0.2/16
+tas8-backend 172.19.0.4/16
+tas8-pgadmin 172.19.0.3/16
+
+IMAGE                     ID             DISK USAGE   CONTENT SIZE   EXTRA
+tas8-backend:multistage   bf4a3deb33c8        245MB         62.2MB   U    
+tas8-backend:simple       86f5d41e93cb        296MB         73.9MB        
+
+node
+dist
+node_modules
+package.json
+80
+sin typescript
+
+dist
+node_modules
+package-lock.json
+package.json
+src
+tsconfig.json
+82
+31.2M	/app
+du: C:/Program Files/Git/app: No such file or directory
+v22.23.5
+psql (PostgreSQL) 17.12
+[tas8-backend:simple] 296122970
+[tas8-backend:multistage] 245369460
+5.2M	/app

@@ -1,0 +1,41 @@
+$ docker compose down
+ Container tas8-backend Stopping 
+ Container tas8-pgadmin Stopping 
+ Container tas8-backend Stopped 
+ Container tas8-backend Removing 
+ Container tas8-backend Removed 
+ Container tas8-pgadmin Stopped 
+ Container tas8-pgadmin Removing 
+ Container tas8-pgadmin Removed 
+ Container tas8-postgres Stopping 
+ Container tas8-postgres Stopped 
+ Container tas8-postgres Removing 
+ Container tas8-postgres Removed 
+ Network tas8_tas8-net Removing 
+ Network tas8_tas8-net Removed 
+$ docker volume ls --filter name=tas8
+DRIVER    VOLUME NAME
+local     tas8_pgadmin-data
+local     tas8_pgdata
+$ docker compose up -d
+ Network tas8_tas8-net Creating 
+ Network tas8_tas8-net Creating 
+ Network tas8_tas8-net Created 
+ Network tas8_tas8-net Created 
+ Container tas8-postgres Creating 
+ Container tas8-postgres Created 
+ Container tas8-pgadmin Creating 
+ Container tas8-backend Creating 
+ Container tas8-backend Created 
+ Container tas8-pgadmin Created 
+ Container tas8-postgres Starting 
+ Container tas8-postgres Started 
+ Container tas8-postgres Waiting 
+ Container tas8-postgres Waiting 
+ Container tas8-postgres Healthy 
+ Container tas8-pgadmin Starting 
+ Container tas8-postgres Healthy 
+ Container tas8-backend Starting 
+ Container tas8-pgadmin Started 
+ Container tas8-backend Started 
+[{"id":1,"nombre":"Teclado mecánico","precio":"45.50","stock":12,"creado_en":"2026-12-09T02:35:39.556Z"},{"id":3,"nombre":"Monitor 24 pulgadas","precio":"119.90","stock":4,"creado_en":"2026-12-09T02:36:00.028Z"}]
